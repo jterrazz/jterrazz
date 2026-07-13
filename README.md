@@ -40,8 +40,7 @@ packages/
 ├── <a href="https://github.com/jterrazz/package-broadcast">package-broadcast</a>        🌐 Multi-channel announcements
 ├── <a href="https://github.com/jterrazz/package-codestyle">package-codestyle</a>        🌐 Unified lint & format rules
 ├── <a href="https://github.com/jterrazz/package-intelligence">package-intelligence</a>     🌐 Composable AI-agent toolkit
-├── <a href="https://github.com/jterrazz/package-logger">package-logger</a>           🌐 Structured logging for Node.js
-├── <a href="https://github.com/jterrazz/package-monitoring">package-monitoring</a>       🌐 Monitoring primitives for Node.js
+├── <a href="https://github.com/jterrazz/package-telemetry">package-telemetry</a>        🌐 Logs, traces & metrics (OpenTelemetry)
 ├── <a href="https://github.com/jterrazz/package-test">package-test</a>             🌐 Shared Vitest config & helpers
 └── <a href="https://github.com/jterrazz/package-typescript">package-typescript</a>       🌐 Shared tsconfig & build presets
 
