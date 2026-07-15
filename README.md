@@ -37,12 +37,12 @@ jterrazz/
 └── <a href="https://github.com/jterrazz/jterrazz-os">jterrazz-os</a>              🔒 Agentic infrastructure & architecture
 
 packages/
+├── <a href="https://github.com/jterrazz/package-analytics">package-analytics</a>        🌐 Vendor-neutral product analytics
 ├── <a href="https://github.com/jterrazz/package-broadcast">package-broadcast</a>        🌐 Multi-channel announcements
-├── <a href="https://github.com/jterrazz/package-codestyle">package-codestyle</a>        🌐 Unified lint & format rules
 ├── <a href="https://github.com/jterrazz/package-intelligence">package-intelligence</a>     🌐 Composable AI-agent toolkit
 ├── <a href="https://github.com/jterrazz/package-telemetry">package-telemetry</a>        🌐 Logs, traces & metrics (OpenTelemetry)
 ├── <a href="https://github.com/jterrazz/package-test">package-test</a>             🌐 Shared Vitest config & helpers
-└── <a href="https://github.com/jterrazz/package-typescript">package-typescript</a>       🌐 Shared tsconfig & build presets
+└── <a href="https://github.com/jterrazz/package-typescript">package-typescript</a>       🌐 Complete TypeScript toolchain — build, lint & checks
 
 other/
 └── <a href="https://github.com/jterrazz/hoverfly-lsp">hoverfly-lsp</a>             🌐 Language server for Hoverfly
