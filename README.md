@@ -27,14 +27,14 @@ signews/
 
 <pre>
 jterrazz/
-├── <a href="https://github.com/jterrazz/jterrazz-cli">jterrazz-cli</a>             🌐 Dev toolkit, dotfiles & AI skills
-├── <a href="https://github.com/jterrazz/jterrazz-infrastructure">jterrazz-infrastructure</a>  🌐 Infrastructure as Code
-├── <a href="https://github.com/jterrazz/jterrazz-web">jterrazz-web</a>             🌐 Portfolio, articles, and photography
 ├── <a href="https://github.com/jterrazz/jterrazz-actions">jterrazz-actions</a>         🌐 Shared CI pipelines
 ├── <a href="https://github.com/jterrazz/jterrazz-articles">jterrazz-articles</a>        🔒 Content source (Obsidian vault)
 ├── <a href="https://github.com/jterrazz/jterrazz-design">jterrazz-design</a>          🔒 Cross-product design system
+├── <a href="https://github.com/jterrazz/jterrazz-infra">jterrazz-infra</a>           🌐 Infrastructure as Code
+├── <a href="https://github.com/jterrazz/jterrazz-os">jterrazz-os</a>              🔒 Agentic infrastructure & architecture
+├── <a href="https://github.com/jterrazz/jterrazz-studio">jterrazz-studio</a>          🌐 Dev machine CLI, conventions & AI skills
 ├── <a href="https://github.com/jterrazz/jterrazz-vpn">jterrazz-vpn</a>             🔒 WireGuard VPN on a TP-Link / OpenWrt router
-└── <a href="https://github.com/jterrazz/jterrazz-os">jterrazz-os</a>              🔒 Agentic infrastructure & architecture
+└── <a href="https://github.com/jterrazz/jterrazz-web">jterrazz-web</a>             🌐 Portfolio, articles, and photography
 
 packages/
 ├── <a href="https://github.com/jterrazz/package-analytics">package-analytics</a>        🌐 Vendor-neutral product analytics
@@ -59,16 +59,16 @@ photopack/
 
 ## Hackathons
 
-**[ETH Waterloo Hackathon](https://github.com/jterrazz/hackathons.ethwaterloo-defi-dy)** → Synthetic asset platform with Chainlink oracles
-<br>**[ETH Paris Hackathon](https://github.com/jterrazz/hackathons.ethparis-collective)** → Blockchain crowdfunding platform
+**[ETH Paris Hackathon](https://github.com/jterrazz/hackathons.ethparis-collective)** → Blockchain crowdfunding platform
+<br>**[ETH Waterloo Hackathon](https://github.com/jterrazz/hackathons.ethwaterloo-defi-dy)** → Synthetic asset platform with Chainlink oracles
 
 ## Systems
 
-**[Expert System](https://github.com/jterrazz/42-expert-system)** → Backward chaining rule-based inference
-<br>**[Malloc](https://github.com/jterrazz/42-malloc)** → Dynamic memory allocator with mmap
-<br>**[Binary Analysis](https://github.com/jterrazz/42-nm-otool)** → Mach-O parsing for nm and otool
-<br>**[Security](https://github.com/jterrazz/42-override)** → Binary exploitation and reverse engineering
+**[Binary Analysis](https://github.com/jterrazz/42-nm-otool)** → Mach-O parsing for nm and otool
 <br>**[Cryptography](https://github.com/jterrazz/42-ssl-md5)** → MD5, SHA-256 and hash algorithms
+<br>**[Expert System](https://github.com/jterrazz/42-expert-system)** → Backward chaining rule-based inference
+<br>**[Malloc](https://github.com/jterrazz/42-malloc)** → Dynamic memory allocator with mmap
+<br>**[Security](https://github.com/jterrazz/42-override)** → Binary exploitation and reverse engineering
 <br>[...](https://github.com/jterrazz?tab=repositories&q=42&type=&language=&sort=)
 
 ---
