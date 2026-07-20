@@ -38,10 +38,12 @@ jterrazz/
 
 packages/
 ├── <a href="https://github.com/jterrazz/package-analytics">package-analytics</a>        🌐 Vendor-neutral product analytics
+├── <a href="https://github.com/jterrazz/package-attestation">package-attestation</a>      🌐 Article attestation — EIP-712, anchored to Bitcoin
 ├── <a href="https://github.com/jterrazz/package-broadcast">package-broadcast</a>        🌐 Multi-channel announcements
 ├── <a href="https://github.com/jterrazz/package-intelligence">package-intelligence</a>     🌐 Composable AI-agent toolkit
+├── <a href="https://github.com/jterrazz/package-reach">package-reach</a>            🌐 Site reach — SEO surfaces, projections & conformance
 ├── <a href="https://github.com/jterrazz/package-telemetry">package-telemetry</a>        🌐 Logs, traces & metrics (OpenTelemetry)
-├── <a href="https://github.com/jterrazz/package-test">package-test</a>             🌐 Shared Vitest config & helpers
+├── <a href="https://github.com/jterrazz/package-test">package-test</a>             🌐 Declarative testing — apis, jobs, clis & websites
 └── <a href="https://github.com/jterrazz/package-typescript">package-typescript</a>       🌐 Complete TypeScript toolchain — build, lint & checks
 
 other/
