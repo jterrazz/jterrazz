@@ -1,4 +1,4 @@
-<p align="center"><b><a href="https://jterrazz.com">jterrazz.com</a></b> 🚀 → Start here — the articles, experiments, and photography behind all of this</p>
+<p align="center"><b><a href="https://jterrazz.com">jterrazz.com</a></b> 🚀 → Start here for the articles, experiments, and photography behind all of this</p>
 
 <div align="right"><sub><i>🌐 public 🔒 private</i></sub></div>
 
