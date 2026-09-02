@@ -10,7 +10,6 @@
 spwn/
 ├── <a href="https://github.com/jterrazz/spwn">spwn</a>                     🌐 Monorepo — core engine & services
 ├── <a href="https://github.com/jterrazz/spwn-motion">spwn-motion</a>              🔒 Motion graphics & promo teasers
-├── <a href="https://github.com/jterrazz/spwn-os">spwn-os</a>                  🔒 Agentic infrastructure & architecture
 └── <a href="https://github.com/jterrazz/spwn-web">spwn-web</a>                 🔒 Web client
 </pre>
 
@@ -21,7 +20,6 @@ signews/
 ├── <a href="https://github.com/jterrazz/signews-api">signews-api</a>              🔒 Backend API
 ├── <a href="https://github.com/jterrazz/signews-broadcast">signews-broadcast</a>        🔒 App Store events broadcaster
 ├── <a href="https://github.com/jterrazz/signews-mobile">signews-mobile</a>           🔒 iOS / Android app
-├── <a href="https://github.com/jterrazz/signews-os">signews-os</a>               🔒 Agentic infrastructure & architecture
 └── <a href="https://github.com/jterrazz/signews-web">signews-web</a>              🔒 Web client
 </pre>
 
@@ -57,8 +55,7 @@ other/
 <pre>
 photopack/
 ├── <a href="https://github.com/jterrazz/photopack">photopack</a>                🌐 Core engine (Rust)
-├── <a href="https://github.com/jterrazz/photopack-macos">photopack-macos</a>          🔒 Native macOS app
-└── <a href="https://github.com/jterrazz/photopack-os">photopack-os</a>             🔒 Agentic infrastructure & architecture
+└── <a href="https://github.com/jterrazz/photopack-macos">photopack-macos</a>          🔒 Native macOS app
 </pre>
 
 ## Hackathons
