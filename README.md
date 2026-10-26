@@ -23,18 +23,18 @@ signews/
 └── <a href="https://github.com/jterrazz/signews-web">signews-web</a>              🔒 Web client
 </pre>
 
-**[Jterrazz](https://jterrazz.com)** 🚀 → Personal space for experiments, articles, and projects
+**Studio** 🏗️ → The shared substrate every product runs on
 
 <pre>
-jterrazz/
-├── <a href="https://github.com/jterrazz/jterrazz-actions">jterrazz-actions</a>         🌐 Shared CI pipelines
-├── <a href="https://github.com/jterrazz/jterrazz-articles">jterrazz-articles</a>        🔒 Content source (Obsidian vault)
-├── <a href="https://github.com/jterrazz/jterrazz-design">jterrazz-design</a>          🔒 Cross-product design system
-├── <a href="https://github.com/jterrazz/jterrazz-infrastructure">jterrazz-infrastructure</a>  🌐 Infrastructure as Code
-├── <a href="https://github.com/jterrazz/jterrazz-os">jterrazz-os</a>              🔒 Agentic infrastructure & architecture
-├── <a href="https://github.com/jterrazz/jterrazz-studio">jterrazz-studio</a>          🌐 Dev machine CLI, conventions & AI skills
-├── <a href="https://github.com/jterrazz/jterrazz-vpn">jterrazz-vpn</a>             🔒 WireGuard VPN on a TP-Link / OpenWrt router
-└── <a href="https://github.com/jterrazz/jterrazz-web">jterrazz-web</a>             🌐 Portfolio, articles, and photography
+studio/
+├── <a href="https://github.com/jterrazz/studio-actions">studio-actions</a>           🌐 Shared CI pipelines
+├── <a href="https://github.com/jterrazz/studio-archive">studio-archive</a>           🔒 Retired projects, kept as source
+├── <a href="https://github.com/jterrazz/studio-design">studio-design</a>            🔒 Cross-product design system
+├── <a href="https://github.com/jterrazz/studio-infrastructure">studio-infrastructure</a>    🌐 Infrastructure as Code
+├── <a href="https://github.com/jterrazz/studio-intelligence">studio-intelligence</a>      🔒 OpenAI-compatible LLM gateway
+├── <a href="https://github.com/jterrazz/studio-os">studio-os</a>                🔒 Agentic infrastructure & architecture
+├── <a href="https://github.com/jterrazz/studio-vpn">studio-vpn</a>               🔒 WireGuard VPN on a TP-Link / OpenWrt router
+└── <a href="https://github.com/jterrazz/studio-workstation">studio-workstation</a>       🌐 Dev machine CLI, conventions & AI skills
 
 packages/
 ├── <a href="https://github.com/jterrazz/package-analytics">package-analytics</a>        🌐 Vendor-neutral product analytics
@@ -45,6 +45,14 @@ packages/
 ├── <a href="https://github.com/jterrazz/package-telemetry">package-telemetry</a>        🌐 Logs, traces & metrics (OpenTelemetry)
 ├── <a href="https://github.com/jterrazz/package-test">package-test</a>             🌐 Declarative testing — apis, jobs, clis & websites
 └── <a href="https://github.com/jterrazz/package-typescript">package-typescript</a>       🌐 Complete TypeScript toolchain — build, lint & checks
+</pre>
+
+**[Jterrazz](https://jterrazz.com)** 🚀 → Personal space for experiments, articles, and projects
+
+<pre>
+jterrazz/
+├── <a href="https://github.com/jterrazz/jterrazz-articles">jterrazz-articles</a>        🔒 Content source (Obsidian vault)
+└── <a href="https://github.com/jterrazz/jterrazz-web">jterrazz-web</a>             🌐 Portfolio, articles, and photography
 
 other/
 └── <a href="https://github.com/jterrazz/hoverfly-lsp">hoverfly-lsp</a>             🌐 Language server for Hoverfly
