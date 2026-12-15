@@ -28,13 +28,15 @@ signews/
 <pre>
 studio/
 ├── <a href="https://github.com/jterrazz/studio-actions">studio-actions</a>           🌐 Shared CI pipelines
+├── <a href="https://github.com/jterrazz/studio-alerts">studio-alerts</a>            🔒 Grafana alerts relayed to Slack
 ├── <a href="https://github.com/jterrazz/studio-archive">studio-archive</a>           🔒 Retired projects, kept as source
+├── <a href="https://github.com/jterrazz/studio-demo">studio-demo</a>              🔒 Product demos rendered from code
 ├── <a href="https://github.com/jterrazz/studio-design">studio-design</a>            🔒 Cross-product design system
 ├── <a href="https://github.com/jterrazz/studio-infrastructure">studio-infrastructure</a>    🌐 Infrastructure as Code
-├── <a href="https://github.com/jterrazz/studio-intelligence">studio-intelligence</a>      🔒 OpenAI-compatible LLM gateway
-├── <a href="https://github.com/jterrazz/studio-os">studio-os</a>                🔒 Agentic infrastructure & architecture
-├── <a href="https://github.com/jterrazz/studio-vpn">studio-vpn</a>               🔒 WireGuard VPN on a TP-Link / OpenWrt router
-└── <a href="https://github.com/jterrazz/studio-workstation">studio-workstation</a>       🌐 Dev machine CLI, conventions & AI skills
+├── <a href="https://github.com/jterrazz/studio-knowledge">studio-knowledge</a>         🔒 The estate's knowledge base
+├── <a href="https://github.com/jterrazz/studio-os">studio-os</a>                🔒 The command post: the CLI, and os, the estate's one interface
+├── <a href="https://github.com/jterrazz/studio-prober">studio-prober</a>            🔒 Runs every unit's health checks
+└── <a href="https://github.com/jterrazz/studio-vpn">studio-vpn</a>               🔒 WireGuard VPN on a TP-Link / OpenWrt router
 
 packages/
 ├── <a href="https://github.com/jterrazz/package-analytics">package-analytics</a>        🌐 Vendor-neutral product analytics
